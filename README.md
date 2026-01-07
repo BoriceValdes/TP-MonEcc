@@ -1,6 +1,3 @@
-# monECC — Correction complète (TP MonECC)
-
-
 ## 1) Rappel du sujet (résumé)
 
 - Courbe elliptique sur \(\mathbb{F}_{101}\) :
